@@ -1,0 +1,11 @@
+# Ignorar todo por defecto
+*
+
+# ✅ Permitir solo estos archivos raíz
+!/app.py
+!/engine_cpp_builder.py
+!/game_core.py
+!/player_animations.py
+
+# ✅ Permitir el archivo .gitignore (para mantener reglas)
+!.gitignore
